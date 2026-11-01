@@ -1,3 +1,3 @@
 # project-demo
-This is my firs Git Repository
+This is my firs Git Repository.
 Author-Priyanshu-Raj
